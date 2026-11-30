@@ -314,6 +314,8 @@ PY
       # home.nix alias: co = "codex --full-auto". Standalone installer under
       # ~/.local/bin is a fallback when sessionPath includes it.
       "codex"
+      # Google Antigravity CLI, the Gemini CLI replacement (`agy` on PATH).
+      "antigravity-cli"
       # Sentry CLI (`sentry-cli` on PATH). Moved from homebrew-core to a cask.
       "sentry-cli"
       "1password"

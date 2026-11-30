@@ -149,6 +149,9 @@ Accessibility permission is still required once per machine. System Settings →
 OpenAI's standalone installer may also put a binary at `~/.local/bin/codex`; that path is on `home.sessionPath`, but brew's `/opt/homebrew/bin` is the reliable install for every shell.
 If you don't use Codex, remove `codex` from `casks` and the `co` alias from `home.nix`.
 
+**About `agy` (Google Antigravity CLI):** Gemini CLI's replacement is the `antigravity-cli` Homebrew cask in `configuration.nix` `homebrew.casks`.
+nix-darwin installs `/opt/homebrew/bin/agy` on switch. Homebrew manages updates; the cask disables automatic updates.
+
 **About `herdr-plus`:** the plugin is declared in `home.nix` (`herdrPlugins`) and installed on home-manager activation when missing (`herdr plugin install cloudmanic/herdr-plus --yes`).
 Authored plugin config (worktree auto-layout, quick-actions) lives under `home/.config/herdr/plugins/config/cloudmanic.herdr-plus/` and is symlinked into the home directory.
 The socket, session, and installed package stay in `~/.local/herdr`, with `~/.config/herdr` pointing there. `rebuild.sh` pins that directory before it retargets `~/.dotfiles`, so the running server stays on the same socket.
